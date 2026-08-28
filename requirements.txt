@@ -1,0 +1,5 @@
+google-play-scraper
+pandas
+scikit-learn
+joblib
+flask
